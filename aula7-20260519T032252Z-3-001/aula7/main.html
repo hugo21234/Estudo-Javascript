@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <h1>Tabelas IMC</h1>
+
+        <ul>
+            <li class="imc">IMC</li>
+            <li>Menos Do Que 18,5</li>
+            <li>Entre 18,5 e 24,9</li>
+            <li>Entre 25 e 29,9</li>
+            <li>Entre 30 e 34,9</li>
+            <li>Entre 35 e 39,9</li>
+            <li>Maior Do Que 40</li>
+
+            <li class="resultado">Resultado</li>
+            <li>Abaixo Do Peso</li>
+            <li>Peso Normal</li>
+            <li>Sobrepeso</li>
+            <li>Obesidade Grau I</li>
+            <li>Obesidade Grau II</li>
+            <li>Obesidade Grau III</li>
+        </ul>
+        
+        <form class="form" action="" method="get">
+            <label for="peso">Peso</label>
+            <input type="text" id="peso">
+
+             <label for="altura">Altura em cm</label>
+            <input type="text" id="altura">
+
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <div class="calculo"></div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
